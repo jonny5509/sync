@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Area Label Sync",
+        "description": "Copy labels assigned to Areas onto their devices and entities."
+      }
+    },
+    "abort": {
+      "already_configured": "Area Label Sync is already configured."
+    }
+  }
+}
