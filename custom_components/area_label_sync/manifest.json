@@ -1,0 +1,10 @@
+{
+  "domain": "area_label_sync",
+  "name": "Area Label Sync",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/jonny5509/sync",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "1.0.0"
+}
