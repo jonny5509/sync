@@ -34,7 +34,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         changed_entities = 0
 
         # Labels on an Area are copied to devices assigned to that Area.
-        for device in list(device_registry.devices.values()):
+        for device in list(device_registry.devices):
             area_id = dr.async_get_effective_area_id(hass, device)
             area = areas.get(area_id)
             if area is None or not area.labels:
