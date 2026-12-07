@@ -1,5 +1,7 @@
 # Area Label Sync
 
+[![Downloads](https://img.shields.io/github/downloads/jonny5509/sync/total?label=downloads)](https://github.com/jonny5509/sync/releases) [![Version](https://img.shields.io/github/v/release/jonny5509/sync?display_name=tag&sort=semver)](https://github.com/jonny5509/sync/releases/latest) [![HACS Compatible](https://img.shields.io/badge/HACS-Compatible-41BDF5.svg)](https://hacs.xyz/)
+
 Home Assistant custom integration that copies labels assigned to an Area onto the Devices and Entities in that Area.
 
 > This is organisation/synchronisation only. Home Assistant labels do not grant permissions or hide entities from other users.
